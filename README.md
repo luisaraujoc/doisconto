@@ -24,8 +24,8 @@ As versões de teste ficam em **Releases**.
 
 | Sistema | Arquivo |
 | --- | --- |
-| Android | `DoisConto-Beta-0.1.2.apk` |
-| Windows | `DoisConto-Beta-0.1.2-Setup.exe` |
+| Android | `DoisConto-Beta-0.1.3.apk` |
+| Windows | `DoisConto-Beta-0.1.3-Setup.exe` |
 
 Já usa o DoisConto? Faça um backup em Configurações, Seus dados, e instale por cima. **Não desinstale antes:** no Android, desinstalar apaga os seus dados.
 
